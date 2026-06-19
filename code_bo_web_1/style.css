@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+GB+J&family=Poppins:wght@300;400;500;600;900&family=Righteous&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+.bg-girl{
+    width: 100%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    position: fixed;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(50%);
+}
+.container {
+    margin: 10px 60px 10px;
+}
+.container .container-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.container .container-header .title{
+    color: rgb(227, 194, 50);
+    font-size: 50px;
+
+    cursor: pointer;
+    font-family: "Playwrite GB J", cursive;
+    font-optical-sizing: auto;
+    font-weight: 1000;
+    font-style: normal;
+}
+.container .container-header .list-container{
+  flex: 1;
+  text-align: right;
+  margin-right: 150px;
+}
+.container .container-header .list-container .list-container{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 30px;
+}
+.container .container-header .list-container .list-container .text-list{
+    text-decoration: none;
+    color: rgb(228, 143, 58);
+    font-family: "Righteous", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    transition: 0.3s ease;
+}
+.container .container-header .list-container .list-container .text-list:hover{
+    color: rgb(24, 99, 228);
+    text-shadow: 1px 1px 10px rgb(224, 87, 224);
+}
+.container .container-header .icon{
+    display: flex;
+    position: relative;
+    margin-right: 80px;
+    gap: 30px;
+}
+.container .container-header .icon .fa-brands{
+    color: rgb(43, 226, 183);
+    font-size: 25px;
+    transition: 0.3s ease;
+}
+.container .container-header .icon .fa-brands:hover{
+    color: rgb(216, 87, 210);
+    transform: scale(1.15);
+}
+.container .container-header .icon-bar{
+    position: relative;
+}
+.container .container-header .icon-bar .fa-solid{
+    color: white;
+    font-size: 25px;
+    transition: 0.3s ease;
+}
+.container .container-header .icon-bar .fa-solid:hover{
+    color: rgb(216, 87, 210);
+    transform: scale(1.15);
+}
+/*section home styling*/
+.section-home{
+    margin: 10px 50px 10px;
+}
+.section-home .all-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.section-home .all-content .content-setion .title-home{
+    font-size: 50px;
+    margin-top:100px ;
+    font-family: "Righteous", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    text-shadow: 1px 1px 10px cornsilk;
+}
+.section-home .all-content .content-setion .prt-home{
+    color: rgb(184, 238, 255);
+    line-height: 1.1cm;
+    font-size: 20px;
+    width: 400px;
+    margin-top: 30px;
+}
+.section-home .all-content .content-setion .btn-home{
+    margin-top: 30px;
+    padding: 10px 50px;
+    border-radius: 20px;
+    font-size: 20px;
+    background-color: rgb(236, 184, 100);
+    color: rgb(226, 90, 11);
+    border: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    transition: 0.3s ease;
+    cursor: pointer;
+
+}
+.section-home .all-content .content-setion .btn-home:hover{
+    background-color: rgb(163, 142, 107);
+    color: rgb(218, 38, 83);
+}
+.section-home .all-content .image {
+    margin-top: 120px;
+    margin-right: 40px;
+}
+/*float of image : variable*/
+@keyframes float{
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-20px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+.section-home .all-content .image .girl-hero {
+    width: 700px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 200px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 70px;
+    filter: saturate(90%);
+    filter: brightness(110%);
+    animation: float 3s ease-in-out infinite;
+}
